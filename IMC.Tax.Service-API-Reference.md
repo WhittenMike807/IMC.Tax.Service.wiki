@@ -15,7 +15,8 @@ REQUEST
 ***
 
 RESPONSE
-| ReturnTaxRate | Type |
+Returns a "ReturnTaxRate" JSON object. The following Entities are currently supported:
+| Entitiy Name | Type |
 |-|-|
 | City | String |
 | State| String |
