@@ -12,14 +12,11 @@ This service provides tax rates for a given US zip code.
 
 REQUEST
 RESPONSE
-`<table class="tg">
-<thead>
-  <tr>
-    <th class="tg-0pky"></th>
-    <th class="tg-0lax"></th>
-  </tr>
-</thead>
-</table>`
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
 City
 State
 ZipCode
