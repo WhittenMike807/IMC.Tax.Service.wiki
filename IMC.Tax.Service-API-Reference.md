@@ -11,6 +11,9 @@ IMC Tax Service will provide sales tax rates and calculations.
 This service provides tax rates for a given US zip code.
 
 REQUEST
+
+***
+
 RESPONSE
 | ReturnTaxRate | Type |
 |-|-|
