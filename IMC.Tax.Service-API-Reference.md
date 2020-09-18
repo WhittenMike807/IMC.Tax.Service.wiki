@@ -12,6 +12,8 @@ This service provides tax rates for a given US zip code.
 
 REQUEST
 
+The input parameter is "userZipCodeInput" of type String.
+
 ***
 
 RESPONSE
